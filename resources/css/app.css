@@ -159,11 +159,16 @@
     }
 
     .tabbar-item {
-        @apply relative flex min-h-[56px] flex-1 flex-col items-center justify-center gap-0.5 rounded-2xl px-1 text-[10px] font-semibold text-slate-500 transition duration-150 active:scale-95;
+        @apply flex min-h-[54px] flex-1 flex-col items-center justify-center gap-1 rounded-2xl px-1 text-[10px] font-semibold text-slate-500 transition duration-150 active:scale-95;
     }
 
     .tabbar-item-active {
         @apply text-brand-600;
+    }
+
+    /* Material Symbols terisi untuk item yang sedang aktif. */
+    .icon-filled {
+        font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
     }
 
     .table-head {

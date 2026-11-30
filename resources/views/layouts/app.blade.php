@@ -32,7 +32,7 @@
     <div class="lg:pl-[272px]">
         @include('partials.topbar')
 
-        <main class="mx-auto w-full max-w-[1400px] px-4 pb-24 pt-3.5 sm:px-6 sm:pt-5 lg:px-8 lg:pb-10">
+        <main class="mx-auto w-full max-w-[1400px] px-4 pb-28 pt-3.5 sm:px-6 sm:pt-5 lg:px-8 lg:pb-10">
             @yield('content')
         </main>
 

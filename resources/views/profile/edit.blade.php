@@ -84,6 +84,25 @@
                 </div>
             </div>
         </div>
+
+        <div class="card-pad">
+            <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                <div>
+                    <p class="text-[13px] font-bold text-ink">Sesi perangkat ini</p>
+                    <p class="mt-0.5 text-[11.5px] leading-relaxed text-slate-500">
+                        Keluar dari akun {{ $user->email }}.
+                    </p>
+                </div>
+                <form method="POST" action="{{ route('logout') }}" class="sm:shrink-0">
+                    @csrf
+                    <button type="submit"
+                        class="flex min-h-[46px] w-full items-center justify-center gap-2 rounded-xl border border-rose-200 bg-rose-50 px-4 text-[12.5px] font-bold text-rose-600 transition active:scale-95 sm:w-auto">
+                        <span class="material-symbols-outlined text-[18px]">logout</span>
+                        Keluar
+                    </button>
+                </form>
+            </div>
+        </div>
     </div>
 @endsection
 

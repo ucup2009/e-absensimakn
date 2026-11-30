@@ -13,56 +13,22 @@
     <div class="mx-auto max-w-[1200px] space-y-4">
 
         {{-- Sapaan --}}
-        <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-            <div class="flex items-center gap-3">
-                @include('partials.avatar', [
-                    'user' => auth()->user(),
-                    'class' => 'h-11 w-11 rounded-xl lg:h-12 lg:w-12 lg:rounded-2xl',
-                    'fallback' => 'bg-brand-500 text-white',
-                    'text' => 'text-[15px]',
-                ])
-                <div class="min-w-0">
-                    <h2 class="text-[19px] font-extrabold leading-tight tracking-tight text-ink sm:text-[26px]">
-                        {{ $greeting }}, {{ auth()->user()->shortName() }} 👋
-                    </h2>
-                    <p class="mt-0.5 text-[12px] text-slate-500 sm:mt-1 sm:text-[13px]">
-                        {{ $today->locale('id')->translatedFormat('l, d F Y') }} •
-                        {{ $notRecorded }} siswa belum absen hari ini.
-                    </p>
-                </div>
+        <div class="flex items-center gap-3">
+            @include('partials.avatar', [
+                'user' => auth()->user(),
+                'class' => 'h-11 w-11 rounded-xl lg:h-12 lg:w-12 lg:rounded-2xl',
+                'fallback' => 'bg-brand-500 text-white',
+                'text' => 'text-[15px]',
+            ])
+            <div class="min-w-0">
+                <h2 class="text-[19px] font-extrabold leading-tight tracking-tight text-ink sm:text-[26px]">
+                    {{ $greeting }}, {{ auth()->user()->shortName() }} 👋
+                </h2>
+                <p class="mt-0.5 text-[12px] text-slate-500 sm:mt-1 sm:text-[13px]">
+                    {{ $today->locale('id')->translatedFormat('l, d F Y') }} •
+                    {{ $notRecorded }} siswa belum absen hari ini.
+                </p>
             </div>
-            <a href="{{ route('attendances.index') }}" class="btn-secondary hidden sm:inline-flex">
-                <span class="material-symbols-outlined text-[19px]">fact_check</span>
-                Lihat rekap
-            </a>
-        </div>
-
-        {{-- Aksi cepat --}}
-        <div class="grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-2.5">
-            <a href="{{ route('scan.index') }}" class="pressable flex items-center gap-2.5 rounded-2xl bg-brand-500 p-3 text-white sm:flex-col sm:items-start sm:p-3.5">
-                <span class="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-white/15">
-                    <span class="material-symbols-outlined text-[20px]">qr_code_scanner</span>
-                </span>
-                <span class="text-[12.5px] font-bold leading-tight">Pindai Masuk</span>
-            </a>
-            <a href="{{ route('scan.index', ['mode' => 'out']) }}" class="pressable flex items-center gap-2.5 rounded-2xl border border-slate-200 bg-white p-3 sm:flex-col sm:items-start sm:p-3.5 lg:border-white/70 lg:bg-white/70 lg:backdrop-blur-xl">
-                <span class="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-amber-50 text-amber-600">
-                    <span class="material-symbols-outlined text-[20px]">logout</span>
-                </span>
-                <span class="text-[12.5px] font-bold leading-tight text-slate-700">Pindai Pulang</span>
-            </a>
-            <a href="{{ route('attendances.index') }}" class="pressable flex items-center gap-2.5 rounded-2xl border border-slate-200 bg-white p-3 sm:flex-col sm:items-start sm:p-3.5 lg:border-white/70 lg:bg-white/70 lg:backdrop-blur-xl">
-                <span class="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-sky-50 text-sky-600">
-                    <span class="material-symbols-outlined text-[20px]">fact_check</span>
-                </span>
-                <span class="text-[12.5px] font-bold leading-tight text-slate-700">Rekap Absen</span>
-            </a>
-            <a href="{{ route('students.index') }}" class="pressable flex items-center gap-2.5 rounded-2xl border border-slate-200 bg-white p-3 sm:flex-col sm:items-start sm:p-3.5 lg:border-white/70 lg:bg-white/70 lg:backdrop-blur-xl">
-                <span class="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-violet-50 text-violet-600">
-                    <span class="material-symbols-outlined text-[20px]">groups</span>
-                </span>
-                <span class="text-[12.5px] font-bold leading-tight text-slate-700">Data Siswa</span>
-            </a>
         </div>
 
         {{-- Angka utama --}}
@@ -133,13 +99,10 @@
                             </div>
                         </div>
                     @empty
-                        <div class="px-5 py-10 text-center">
+                        <div class="px-5 py-12 text-center">
                             <span class="material-symbols-outlined text-4xl text-slate-300">qr_code_scanner</span>
                             <p class="mt-2 text-sm font-semibold text-slate-500">Belum ada yang absen</p>
                             <p class="text-[11px] text-slate-400">Arahkan siswa ke kiosk untuk memindai kartu.</p>
-                            <a href="{{ route('scan.index') }}" class="btn-primary mt-4 w-full sm:w-auto">
-                                <span class="material-symbols-outlined text-[19px]">qr_code_scanner</span> Buka Pindai
-                            </a>
                         </div>
                     @endforelse
                 </div>
