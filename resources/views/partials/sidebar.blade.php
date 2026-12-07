@@ -34,7 +34,7 @@
 @endphp
 
 <aside data-sidebar
-    class="fixed inset-y-0 left-0 z-50 flex w-[272px] -translate-x-full flex-col overflow-hidden border-r border-white/10 bg-brand-900/85 text-white shadow-[0_24px_60px_-24px_rgba(4,33,22,0.7)] backdrop-blur-2xl transition-transform duration-300 lg:translate-x-0">
+    class="fixed inset-y-0 left-0 z-50 flex w-[272px] -translate-x-full flex-col overflow-hidden border-r border-brand-950/40 bg-brand-900 text-white shadow-xl transition-transform duration-300 lg:translate-x-0">
     <div class="pointer-events-none absolute inset-0 bg-grid opacity-20"></div>
 
     <div class="relative flex items-center gap-3 px-5 pb-4 pt-5">
@@ -95,4 +95,4 @@
     </div>
 </aside>
 
-<div data-sidebar-overlay class="fixed inset-0 z-40 hidden bg-slate-900/40 backdrop-blur-sm lg:hidden"></div>
+<div data-sidebar-overlay class="fixed inset-0 z-40 hidden bg-slate-900/50 lg:hidden"></div>

@@ -26,13 +26,11 @@
 
 <body class="h-full bg-[#F4F5F7]">
     <div class="flex min-h-full items-center justify-center p-0 sm:p-6 lg:p-10">
-        <div class="flex min-h-full w-full max-w-[1180px] overflow-hidden bg-white shadow-[0_20px_60px_-28px_rgba(15,23,42,0.35)] ring-1 ring-slate-200/70 sm:min-h-[min(720px,calc(100vh-3rem))] sm:rounded-2xl">
+        <div class="flex min-h-full w-full max-w-[1180px] overflow-hidden bg-white shadow-xl ring-1 ring-slate-200/70 sm:min-h-[min(720px,calc(100vh-3rem))] sm:rounded-2xl">
 
             {{-- Panel identitas lembaga --}}
             <section class="relative hidden w-[46%] shrink-0 overflow-hidden bg-gradient-to-br from-[#0E6743] via-[#0B5A38] to-[#094D30] lg:flex xl:w-[47%]">
                 <div class="absolute inset-0 bg-grid opacity-[0.18]"></div>
-                <div class="absolute -left-24 top-1/4 h-72 w-72 rounded-full bg-emerald-300/10 blur-3xl"></div>
-                <div class="absolute -bottom-20 right-0 h-72 w-72 rounded-full bg-emerald-200/10 blur-3xl"></div>
 
                 <div class="relative flex w-full flex-col p-10 xl:p-12">
                     <div>
@@ -43,14 +41,14 @@
                     </div>
 
                     <div class="flex flex-1 items-center justify-center py-10">
-                        <div class="rounded-[2rem] bg-white/95 p-4 shadow-[0_28px_60px_-28px_rgba(0,0,0,0.65)] ring-1 ring-white/40">
+                        <div class="rounded-[2rem] bg-white p-4 shadow-xl ring-1 ring-black/5">
                             <img src="{{ $logoSrc }}" alt="Logo MAKN Ende"
                                 class="w-[210px] max-w-full select-none object-contain xl:w-[240px]">
                         </div>
                     </div>
 
                     <div>
-                        <div class="rounded-xl border border-white/10 bg-[#0A5033]/80 p-5 backdrop-blur-sm">
+                        <div class="rounded-xl border border-white/10 bg-[#0A5033] p-5">
                             <p class="relative pl-6 text-[11.5px] leading-relaxed text-white/80">
                                 <span class="absolute -top-1 left-0 font-serif text-[26px] leading-none text-white/35">“</span>
                                 Disiplin, wujudkan generasi santri vokasi yang berdisiplin tinggi, unggul teknologi, dan teguh berakhlak mulia di Bumi Pancasila Ende.
@@ -141,7 +139,7 @@
                     </form>
 
                     <button type="button" id="app-server-settings"
-                        class="mt-4 hidden w-full items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white/70 px-3 py-2.5 text-[11.5px] font-semibold text-brand-700 transition hover:bg-white">
+                        class="mt-4 hidden w-full items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-[11.5px] font-semibold text-brand-700 transition hover:bg-white">
                         <span class="material-symbols-outlined text-[16px]">dns</span>
                         <span>Alamat server: <span id="app-server-url" class="font-normal"></span></span>
                     </button>
@@ -153,14 +151,14 @@
                         </p>
                         <div class="mt-2.5 grid gap-2 sm:grid-cols-2">
                             <button type="button" data-demo-email="admin@maknende.sch.id" data-demo-password="password"
-                                class="flex items-center gap-2.5 rounded-lg bg-white/90 px-3 py-2.5 text-left shadow-[0_1px_2px_rgba(16,24,40,0.04)] ring-1 ring-[#E4E0F5] transition hover:bg-white hover:ring-brand-300">
+                                class="flex items-center gap-2.5 rounded-lg bg-white px-3 py-2.5 text-left shadow-[0_1px_2px_rgba(16,24,40,0.04)] ring-1 ring-[#E4E0F5] transition hover:bg-white hover:ring-brand-300">
                                 <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-brand-50 text-brand-500">
                                     <span class="material-symbols-outlined text-[16px]">person</span>
                                 </span>
                                 <span class="text-[11px] font-semibold leading-tight text-slate-700">Ustadz Mansyur<br><span class="font-medium text-slate-400">(Admin Utama)</span></span>
                             </button>
                             <button type="button" data-demo-email="wali01@maknende.sch.id" data-demo-password="password"
-                                class="flex items-center gap-2.5 rounded-lg bg-white/90 px-3 py-2.5 text-left shadow-[0_1px_2px_rgba(16,24,40,0.04)] ring-1 ring-[#E4E0F5] transition hover:bg-white hover:ring-brand-300">
+                                class="flex items-center gap-2.5 rounded-lg bg-white px-3 py-2.5 text-left shadow-[0_1px_2px_rgba(16,24,40,0.04)] ring-1 ring-[#E4E0F5] transition hover:bg-white hover:ring-brand-300">
                                 <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-brand-50 text-brand-500">
                                     <span class="material-symbols-outlined text-[16px]">person</span>
                                 </span>
@@ -182,7 +180,7 @@
                     </div>
 
                     <div class="mt-4 flex items-center gap-3 rounded-xl bg-[#F1EFFB] px-3.5 py-3">
-                        <span class="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-white/80 text-[#5B4BB7]">
+                        <span class="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-white text-[#5B4BB7]">
                             <span class="material-symbols-outlined text-[18px]">headset_mic</span>
                         </span>
                         <p class="flex-1 text-[10.5px] leading-snug text-[#6C63A8]">Kendala akun presensi?</p>

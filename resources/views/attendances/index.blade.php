@@ -200,7 +200,7 @@
     </div>
 
     {{-- Modal input manual --}}
-    <div data-modal id="manualAttendance" class="fixed inset-0 z-[60] hidden items-center justify-center bg-slate-900/50 p-4 backdrop-blur-sm">
+    <div data-modal id="manualAttendance" class="fixed inset-0 z-[60] hidden items-center justify-center bg-slate-900/60 p-4">
         <div class="max-h-[92vh] w-full max-w-lg overflow-y-auto rounded-2xl bg-white p-5 shadow-2xl">
             <div class="flex items-start justify-between">
                 <div>
@@ -227,7 +227,7 @@
                         </button>
                     </div>
                     <div id="student_results" data-student-results role="listbox"
-                        class="mt-2 hidden max-h-56 overflow-y-auto rounded-2xl border border-white/70 bg-white/95 p-1.5 shadow-lg shadow-slate-900/5 backdrop-blur-xl"></div>
+                        class="mt-2 hidden max-h-56 overflow-y-auto rounded-2xl border border-slate-200 bg-white p-1.5 shadow-lg shadow-slate-900/5"></div>
                     <p data-student-hint class="mt-1.5 text-[11px] text-slate-400">Ketik nama atau NISN, lalu pilih dari daftar.</p>
                 </div>
                 <div class="grid grid-cols-2 gap-3">

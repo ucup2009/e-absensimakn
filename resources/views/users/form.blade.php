@@ -26,7 +26,7 @@
             <div class="grid gap-3.5 sm:grid-cols-2">
                 <div class="sm:col-span-2">
                     <label class="label">Foto Pengguna</label>
-                    <div class="flex items-center gap-3.5 rounded-2xl border border-slate-200 bg-white/70 p-3">
+                    <div class="flex items-center gap-3.5 rounded-2xl border border-slate-200 bg-white p-3">
                         <div id="photo-preview" class="h-16 w-16 shrink-0 overflow-hidden rounded-2xl bg-slate-100">
                             @include('partials.avatar', [
                                 'user' => $user,

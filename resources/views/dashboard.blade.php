@@ -124,7 +124,7 @@
                     <div class="mt-4 flex items-center gap-4">
                         <div class="relative h-24 w-24 shrink-0 rounded-full"
                             style="background: conic-gradient(#10b981 0 {{ $rate }}%, #e6efea {{ $rate }}% 100%);">
-                            <div class="absolute inset-[9px] grid place-items-center rounded-full bg-white/90">
+                            <div class="absolute inset-[9px] grid place-items-center rounded-full bg-white">
                                 <span class="text-lg font-extrabold text-ink">{{ $rate }}%</span>
                             </div>
                         </div>

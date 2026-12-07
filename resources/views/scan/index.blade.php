@@ -59,20 +59,20 @@
                             </div>
                         </div>
 
-                        <div class="absolute left-4 top-4 flex items-center gap-2 rounded-lg bg-black/50 px-2.5 py-1.5 text-[10px] font-bold uppercase tracking-wider text-white/80 backdrop-blur">
+                        <div class="absolute left-4 top-4 flex items-center gap-2 rounded-lg bg-black/60 px-2.5 py-1.5 text-[10px] font-bold uppercase tracking-wider text-white/80">
                             <span class="pulse-dot h-1.5 w-1.5 rounded-full bg-rose-400"></span> Live • Kamera 01
                         </div>
 
-                        <div class="absolute bottom-4 left-1/2 w-[88%] -translate-x-1/2 rounded-xl bg-black/55 px-4 py-2.5 text-center backdrop-blur">
+                        <div class="absolute bottom-4 left-1/2 w-[88%] -translate-x-1/2 rounded-xl bg-black/65 px-4 py-2.5 text-center">
                             <p class="text-[12px] font-semibold text-white" id="scanner-hint">Arahkan kartu pelajar ke area bidik QR Code</p>
                             <p class="mt-0.5 text-[10px] text-white/50" id="scanner-subhint">Mode <span id="mode-label">Masuk Pagi</span> • validasi waktu otomatis oleh sistem</p>
                         </div>
 
                         <div class="absolute bottom-20 right-4 flex flex-col gap-2">
-                            <button type="button" id="flip-camera" title="Ganti kamera" class="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10 text-white/80 backdrop-blur transition hover:bg-white/20">
+                            <button type="button" id="flip-camera" title="Ganti kamera" class="flex h-10 w-10 items-center justify-center rounded-xl bg-black/40 text-white/80 transition hover:bg-black/60">
                                 <span class="material-symbols-outlined text-[20px]">cameraswitch</span>
                             </button>
-                            <button type="button" id="toggle-camera" title="Hentikan kamera" class="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10 text-white/80 backdrop-blur transition hover:bg-white/20">
+                            <button type="button" id="toggle-camera" title="Hentikan kamera" class="flex h-10 w-10 items-center justify-center rounded-xl bg-black/40 text-white/80 transition hover:bg-black/60">
                                 <span class="material-symbols-outlined text-[20px]">videocam_off</span>
                             </button>
                         </div>
@@ -266,7 +266,7 @@
     </div>
 
     {{-- Modal manual --}}
-    <div data-modal id="manualModal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-slate-900/50 p-4 backdrop-blur-sm">
+    <div data-modal id="manualModal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-slate-900/60 p-4">
         <div class="w-full max-w-md rounded-2xl bg-white p-5 shadow-2xl">
             <div class="flex items-start justify-between">
                 <div>

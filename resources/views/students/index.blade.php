@@ -231,7 +231,7 @@
     </div>
 
     {{-- Import modal --}}
-    <div data-modal id="importModal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-slate-900/50 p-4 backdrop-blur-sm">
+    <div data-modal id="importModal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-slate-900/60 p-4">
         <div class="w-full max-w-md rounded-2xl bg-white p-5 shadow-2xl">
             <div class="flex items-start justify-between">
                 <div>
